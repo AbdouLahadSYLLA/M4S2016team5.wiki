@@ -21,7 +21,7 @@ Liens consultés : http://www.android-mt.com/news/top-5-des-meilleures-applicati
 
 5.	Les API qui pourront être utilisées dans l’implémentation de la solution sont :
 
-:+1:  API GOOGLE MAPS : pour la géolocalisation 
-:+1: API FIREBASE: Technologie Web Service pour la gestion des utilisateurs au niveau d’une base de données centralisée pour gérer l'espace membre des utilisateurs
-:+1: API GOOGLE Cloud Messaging for Android : pour la gestion des notifications entre utilisateur de l'application (pas peu terminé par contrainte de temps)
+* :+1:  API GOOGLE MAPS : pour la géolocalisation 
+* :+1: API FIREBASE: Technologie Web Service pour la gestion des utilisateurs au niveau d’une base de données centralisée pour gérer l'espace membre des utilisateurs
+* :+1: API GOOGLE Cloud Messaging for Android : pour la gestion des notifications entre utilisateur de l'application (pas peu terminé par contrainte de temps)
 Toutes les informations par rapport à GOOGLE Cloud Messaging for Android sont fournies sur ce lien : https://developers.google.com/cloud-messaging/android/start
