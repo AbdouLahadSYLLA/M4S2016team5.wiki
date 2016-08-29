@@ -1,5 +1,3 @@
-![](https://www.google.sn/search?q=embouteillage+dakar&espv=2&biw=1280&bih=675&tbm=isch&imgil=tYwt_ijmELGhJM%253A%253B8-O1k-sxXi_ybM%253Bhttp%25253A%25252F%25252Fwww.seneplus.com%25252Fsociete%25252Fdakar-enfume-etouffe&source=iu&pf=m&fir=tYwt_ijmELGhJM%253A%252C8-O1k-sxXi_ybM%252C_&usg=__2oWMz8OhO7N_4als16BkqqdnE1Q%3D&ved=0ahUKEwjLuv-ir4zOAhUKvRoKHYvpAgsQyjcILg&ei=fdiUV4uIGor6aovTi1g#imgrc=tYwt_ijmELGhJM%3A)
-
 1.	Problèmes à résoudre
 * Dans le cadre du projet de développement d’une application je propose comme solution une application qui va aider  les chauffeurs à éviter les embouteillages à Dakar.
 * Cette application aura comme nom ## Dakar Trafic.
@@ -25,3 +23,6 @@ Liens consultés : http://www.android-mt.com/news/top-5-des-meilleures-applicati
 * :+1: API FIREBASE: Technologie Web Service pour la gestion des utilisateurs au niveau d’une base de données centralisée pour gérer l'espace membre des utilisateurs
 * :+1: API GOOGLE Cloud Messaging for Android : pour la gestion des notifications entre utilisateur de l'application (pas peu terminé par contrainte de temps)
 Toutes les informations par rapport à GOOGLE Cloud Messaging for Android sont fournies sur ce lien : https://developers.google.com/cloud-messaging/android/start
+
+6.Lien vers la vidéo finale sur YouTube :
+https://www.youtube.com/watch?v=3nZq4qoBAkQ&feature=youtube 
